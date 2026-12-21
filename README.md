@@ -8,7 +8,7 @@ I study how people work with AI and which new products and business models take 
 
 ## AI Tools
 
-日常工作里，哪些事可以交给 Agent？我从公众号运营开始。
+办公自动化工具、内容生成应用与 AI Agent
 
 <table>
   <thead><tr height="37" valign="middle" align="left"><th width="197" align="left">用途</th><th width="170" align="left">形态</th><th width="245" align="left">产品名</th><th width="113" align="left">状态</th><th width="120" align="left">入口</th></tr></thead>
@@ -36,13 +36,13 @@ I study how people work with AI and which new products and business models take 
 
 ## Skills
 
-我把每次写稿都要交代的细节，整理成 Agent 可以复用的 Skill。
+用于产品策划、设计和内容创作的可复用工作流
 
 <p><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　Turn a topic into an illustrated, formatted WeChat article.</p>
 
 ## Experiments
 
-从指尖推开的贴纸，到抬手织出的网。
+AI 创意小工具与互动玩法
 
 <p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
@@ -50,6 +50,6 @@ I study how people work with AI and which new products and business models take 
 
 ## Perspectives
 
-同一道办公题连做三次，Agent 能每次都做对吗？
+AI 产品评测与商业观察
 
 <p><a href="https://github.com/xuanerxx777/yunfan-agent-evaluation">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. 27 tasks passed all three rounds.　<a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Read&nbsp;report</a></p>
