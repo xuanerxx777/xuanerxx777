@@ -8,8 +8,6 @@ I study how people work with AI and which new products and business models take 
 
 ## AI Tools
 
-办公自动化工具、内容生成应用与 AI Agent
-
 <table>
   <thead><tr height="37" valign="middle" align="left"><th width="197" align="left">用途</th><th width="170" align="left">形态</th><th width="245" align="left">产品名</th><th width="113" align="left">状态</th><th width="120" align="left">入口</th></tr></thead>
   <tbody>
@@ -36,20 +34,14 @@ I study how people work with AI and which new products and business models take 
 
 ## Skills
 
-用于产品策划、设计和内容创作的可复用工作流
-
 <p><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　Turn a topic into an illustrated, formatted WeChat article.</p>
 
 ## Experiments
-
-AI 创意小工具与互动玩法
 
 <p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
 <p><a href="https://xuanerxx777.github.io/webshift-ar/">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.</p>
 
 ## Perspectives
-
-AI 产品评测与商业观察
 
 <p><a href="https://github.com/xuanerxx777/yunfan-agent-evaluation">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. 27 tasks passed all three rounds.　<a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Read&nbsp;report</a></p>
