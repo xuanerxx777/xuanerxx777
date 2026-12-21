@@ -12,15 +12,15 @@ I study how people work with AI and which new products and business models take 
 <div><sub><table>
   <thead><tr height="37" valign="middle" align="left"><th width="197" align="left">用途</th><th width="170" align="left">形态</th><th width="245" align="left">产品名</th><th width="113" align="left">状态</th><th width="120" align="left">入口</th></tr></thead>
   <tbody>
-    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Office &amp; Product Tools</strong></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Content operations</td><td>Workspace</td><td><strong>WeChat Creator Workspace</strong></td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td>AI Product Tools</td><td>—</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Office&nbsp;&amp;&nbsp;Product&nbsp;Tools</strong></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Content&nbsp;operations</td><td>Workspace</td><td><strong>WeChat&nbsp;Creator&nbsp;Workspace</strong></td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>AI&nbsp;Product&nbsp;Tools</td><td>—</td><td>—</td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Agents</strong></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Personal tasks</td><td>Personal Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td>Multi-step tasks</td><td>General Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Generative AI</strong></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Marketing visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td>Pet stickers</td><td>AIGC</td><td><strong>小宝的家</strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try it</a></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Personal&nbsp;tasks</td><td>Personal&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>Multi-step&nbsp;tasks</td><td>General&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Generative&nbsp;AI</strong></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Marketing&nbsp;visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong>小宝的家</strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
   </tbody>
 </table></sub></div>
 
