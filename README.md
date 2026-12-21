@@ -5,10 +5,12 @@
   <img width="100%" src="./assets/motion.svg" alt="I’m exploring how AI is changing the way we create, think, and work. 我在探索 AI 如何改变我们创造、思考和工作的方式。">
 </picture></p>
 
-<p><strong>👋 Hi, I’m Xuan.</strong></p>
+<h2>👋 Hi, I’m Xuaner 🍬</h2>
 
-<p>I build <strong>AI products, agents, and skills</strong> and test them on real tasks.<br>
-I study how people work with AI and which products and business models last.　<a href="#ai-tools">Explore&nbsp;my&nbsp;work&nbsp;↗</a></p>
+<h3>I build AI products, agents, and skills and test them on real tasks.<br>
+I study how people work with AI and which products and business models last.</h3>
+
+<p><a href="#ai-tools">Explore&nbsp;my&nbsp;work&nbsp;↗</a><br><br></p>
 
 ## AI Tools
 
