@@ -40,6 +40,8 @@ I study how people work with AI and which new products and business models take 
 
 <p><a href="https://xuanerxx777.github.io/xiaobao-home/">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.</p>
 
+<p><a href="https://xuanerxx777.github.io/webshift-ar/">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.</p>
+
 ## Perspectives
 
 <p><a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. Which office tasks can an agent handle reliably?</p>
