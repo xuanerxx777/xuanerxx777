@@ -8,6 +8,8 @@ I study how people work with AI and which new products and business models take 
 
 ## AI Tools
 
+日常工作里，哪些事可以交给 Agent？我从公众号运营开始。
+
 <table>
   <thead><tr height="37" valign="middle" align="left"><th width="197" align="left">用途</th><th width="170" align="left">形态</th><th width="245" align="left">产品名</th><th width="113" align="left">状态</th><th width="120" align="left">入口</th></tr></thead>
   <tbody>
@@ -19,7 +21,7 @@ I study how people work with AI and which new products and business models take 
     <tr height="37" valign="middle" align="left"><td>Multi-step&nbsp;tasks</td><td>General&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Generative&nbsp;AI</strong></td></tr>
     <tr height="37" valign="middle" align="left"><td>Marketing&nbsp;visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong>小宝的家</strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong><a href="https://github.com/xuanerxx777/xiaobao-home">小宝的家</a></strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
   </tbody>
 </table>
 
@@ -34,14 +36,20 @@ I study how people work with AI and which new products and business models take 
 
 ## Skills
 
+我把每次写稿都要交代的细节，整理成 Agent 可以复用的 Skill。
+
 <p><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　Turn a topic into an illustrated, formatted WeChat article.</p>
 
 ## Experiments
 
-<p><a href="https://xuanerxx777.github.io/xiaobao-home/">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.</p>
+从指尖推开的贴纸，到抬手织出的网。
+
+<p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
 <p><a href="https://xuanerxx777.github.io/webshift-ar/">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.</p>
 
 ## Perspectives
 
-<p><a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. Which office tasks can an agent handle reliably?</p>
+同一道办公题连做三次，Agent 能每次都做对吗？
+
+<p><a href="https://github.com/xuanerxx777/yunfan-agent-evaluation">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. 27 tasks passed all three rounds.　<a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Read&nbsp;report</a></p>
