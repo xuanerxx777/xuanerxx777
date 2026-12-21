@@ -1,0 +1,46 @@
+<p><picture>
+  <source media="(max-width: 700px)" srcset="./assets/opening-small.svg">
+  <img width="100%" src="./assets/opening.svg" alt="I’m exploring how AI is changing the way we create, think, and work. 我在探索 AI 如何改变我们创造、思考和工作的方式。">
+</picture></p>
+
+<p>I build AI products, agents, and skills, then test their limits on real tasks.<br>
+I study how people work with AI and which new products and business models take hold.　<a href="#ai-tools">Explore&nbsp;my&nbsp;work</a></p>
+
+<p><br>
+<a name="ai-tools"></a><strong>AI Tools</strong></p>
+
+<div><sub><table>
+  <thead><tr height="37" valign="middle" align="left"><th width="197" align="left">用途</th><th width="170" align="left">形态</th><th width="245" align="left">产品名</th><th width="113" align="left">状态</th><th width="120" align="left">入口</th></tr></thead>
+  <tbody>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Office &amp; Product Tools</strong></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Content operations</td><td>Workspace</td><td><strong>WeChat Creator Workspace</strong></td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>AI Product Tools</td><td>—</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Agents</strong></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Personal tasks</td><td>Personal Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>Multi-step tasks</td><td>General Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Generative AI</strong></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Marketing visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>Pet stickers</td><td>AIGC</td><td><strong>小宝的家</strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try it</a></td></tr>
+  </tbody>
+</table></sub></div>
+
+<p><sub>My Toolkit</sub><br>
+<img src="./assets/tool-codex.svg" alt="Codex" width="64" height="20">
+<img src="./assets/tool-python.svg" alt="Python" width="68" height="20">
+<img src="./assets/tool-javascript.svg" alt="JavaScript" width="85" height="20">
+<img src="./assets/tool-html.svg" alt="HTML5" width="68" height="20">
+<img src="./assets/tool-markdown.svg" alt="Markdown" width="85" height="20">
+<img src="./assets/tool-gh-pages.svg" alt="GitHub Pages" width="103" height="20">
+</p>
+
+<p><br>
+<strong>Skills</strong><br>
+<sub><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　Turn a topic into an illustrated, formatted WeChat article.</sub></p>
+
+<p><br>
+<strong>Experiments</strong><br>
+<sub><a href="https://xuanerxx777.github.io/xiaobao-home/">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.</sub></p>
+
+<p><br>
+<strong>Perspectives</strong><br>
+<sub><a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. Which office tasks can an agent handle reliably?</sub></p>
