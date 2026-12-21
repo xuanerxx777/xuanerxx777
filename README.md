@@ -1,10 +1,14 @@
 <p><picture>
-  <source media="(max-width: 700px)" srcset="./assets/opening-small.svg">
-  <img width="100%" src="./assets/opening.svg" alt="I’m exploring how AI is changing the way we create, think, and work. 我在探索 AI 如何改变我们创造、思考和工作的方式。">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/still-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg">
+  <source media="(max-width: 700px)" srcset="./assets/motion-small.svg">
+  <img width="100%" src="./assets/motion.svg" alt="I’m exploring how AI is changing the way we create, think, and work. 我在探索 AI 如何改变我们创造、思考和工作的方式。">
 </picture></p>
 
-<p>I build AI products, agents, and skills, then test their limits on real tasks.<br>
-I study how people work with AI and which new products and business models take hold.　<a href="#ai-tools">Explore&nbsp;my&nbsp;work</a></p>
+<p><strong>👋 Hi, I’m Xuan.</strong></p>
+
+<p>I build <strong>AI products, agents, and skills</strong> and test them on real tasks.<br>
+I study how people work with AI and which products and business models last.　<a href="#ai-tools">Explore&nbsp;my&nbsp;work&nbsp;↗</a></p>
 
 ## AI Tools
 
