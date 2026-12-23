@@ -44,6 +44,8 @@ I study how people work with AI and which products and business models last.</p>
 
 ## Experiments
 
+<p><a href="https://github.com/xuanerxx777/lobster-brain">Lobster Brain</a>　Use your phone to play a trailer or join a meeting on your Mac.　<a href="https://github.com/xuanerxx777/lobster-brain/blob/main/README.en.md#quick-start">Run&nbsp;locally</a></p>
+
 <p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
 <p><a href="https://xuanerxx777.github.io/webshift-ar/">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.</p>
