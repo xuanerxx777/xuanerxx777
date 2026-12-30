@@ -27,7 +27,6 @@ I study how people work with AI and which products and business models last.</p>
     <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong><a href="https://github.com/xuanerxx777/xiaobao-home">小宝的家</a></strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
     <tr height="37" valign="middle" align="left"><td>Gesture&nbsp;effects</td><td>Camera&nbsp;AR</td><td><strong><a href="https://github.com/xuanerxx777/webshift-ar">Web Shift · 蛛网觉醒</a></strong></td><td>Live</td><td><a href="https://xuanerxx777.github.io/webshift-ar/">Try&nbsp;it</a></td></tr>
     <tr height="37" valign="middle" align="left"><td>Games&nbsp;&amp;&nbsp;VR</td><td>Portfolio</td><td><strong><a href="https://github.com/xuanerxx777/game-world">Game World</a></strong></td><td>Live</td><td><a href="https://xuanerxx777.github.io/game-world/">Explore</a></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Marketing&nbsp;visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
   </tbody>
 </table>
 
