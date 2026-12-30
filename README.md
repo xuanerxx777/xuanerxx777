@@ -23,9 +23,11 @@ I study how people work with AI and which products and business models last.</p>
     <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Agents</strong></td></tr>
     <tr height="37" valign="middle" align="left"><td>Personal&nbsp;tasks</td><td>Personal&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td>Multi-step&nbsp;tasks</td><td>General&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
-    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Generative&nbsp;AI</strong></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Marketing&nbsp;visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Creativity&nbsp;&amp;&nbsp;Games</strong></td></tr>
     <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong><a href="https://github.com/xuanerxx777/xiaobao-home">小宝的家</a></strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Gesture&nbsp;effects</td><td>Camera&nbsp;AR</td><td><strong><a href="https://github.com/xuanerxx777/webshift-ar">Web Shift · 蛛网觉醒</a></strong></td><td>Live</td><td><a href="https://xuanerxx777.github.io/webshift-ar/">Try&nbsp;it</a></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Games&nbsp;&amp;&nbsp;VR</td><td>Portfolio</td><td><strong><a href="https://github.com/xuanerxx777/game-world">Game World</a></strong></td><td>Live</td><td><a href="https://xuanerxx777.github.io/game-world/">Explore</a></td></tr>
+    <tr height="37" valign="middle" align="left"><td>Marketing&nbsp;visuals</td><td>AIGC</td><td>—</td><td>Planned</td><td>—</td></tr>
   </tbody>
 </table>
 
@@ -48,7 +50,7 @@ I study how people work with AI and which products and business models last.</p>
 
 <p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
-<p><a href="https://xuanerxx777.github.io/webshift-ar/">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.</p>
+<p><a href="https://github.com/xuanerxx777/webshift-ar">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.　<a href="https://xuanerxx777.github.io/webshift-ar/">Try&nbsp;it</a></p>
 
 ## Perspectives
 
