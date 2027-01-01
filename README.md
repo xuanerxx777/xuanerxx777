@@ -21,7 +21,7 @@ I study how people work with AI and which products and business models last.</p>
     <tr height="37" valign="middle" align="left"><td>Content&nbsp;operations</td><td>Workspace</td><td><strong>WeChat&nbsp;Creator&nbsp;Workspace</strong></td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td>AI&nbsp;Product&nbsp;Tools</td><td>—</td><td>—</td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Agents</strong></td></tr>
-    <tr height="37" valign="middle" align="left"><td>Personal&nbsp;tasks</td><td>Personal&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
+    <tr height="37" valign="middle" align="left"><td>Personal&nbsp;tasks</td><td>Personal&nbsp;Agent</td><td><strong><a href="https://github.com/xuanerxx777/Personal-Agent">Personal Agent · AI 玩意儿</a></strong></td><td>Live</td><td><a href="https://github.com/xuanerxx777/Personal-Agent#30-秒开始">Run&nbsp;locally</a></td></tr>
     <tr height="37" valign="middle" align="left"><td>Multi-step&nbsp;tasks</td><td>General&nbsp;Agent</td><td>—</td><td>Planned</td><td>—</td></tr>
     <tr height="37" valign="middle" align="left"><td colspan="5"><strong>Creativity&nbsp;&amp;&nbsp;Games</strong></td></tr>
     <tr height="37" valign="middle" align="left"><td>Pet&nbsp;stickers</td><td>AIGC</td><td><strong><a href="https://github.com/xuanerxx777/xiaobao-home">小宝的家</a></strong></td><td>Prototype</td><td><a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></td></tr>
