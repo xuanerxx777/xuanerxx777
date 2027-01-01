@@ -41,16 +41,16 @@ I study how people work with AI and which products and business models last.</p>
 
 ## Skills
 
-<p><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　Turn a topic into an illustrated, formatted WeChat article.</p>
+<p><a href="https://github.com/xuanerxx777/ai-article-writing">AI Article Writing</a>　输入一个选题，自动生成配好图、排好版的微信公众号文章。</p>
 
 ## Experiments
 
-<p><a href="https://github.com/xuanerxx777/lobster-brain">Lobster Brain</a>　Use your phone to play a trailer or join a meeting on your Mac.　<a href="https://github.com/xuanerxx777/lobster-brain/blob/main/README.en.md#quick-start">Run&nbsp;locally</a></p>
+<p><a href="https://github.com/xuanerxx777/lobster-brain">Lobster Brain</a>　用手机控制 Mac 播放预告片或加入会议。　<a href="https://github.com/xuanerxx777/lobster-brain/blob/main/README.en.md#quick-start">Run&nbsp;locally</a></p>
 
-<p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　Drag one sticker and watch the others bounce out of its way.　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
+<p><a href="https://github.com/xuanerxx777/xiaobao-home">Sticker Physics</a>　拖动一张贴纸，周围的贴纸就会被弹开。　<a href="https://xuanerxx777.github.io/xiaobao-home/">Try&nbsp;it</a></p>
 
-<p><a href="https://github.com/xuanerxx777/webshift-ar">Web Shift</a>　Raise your hands to weave a web, then suit up and shoot webs with a gesture.　<a href="https://xuanerxx777.github.io/webshift-ar/">Try&nbsp;it</a></p>
+<p><a href="https://github.com/xuanerxx777/webshift-ar">Web Shift</a>　举起双手织网，穿上战衣，再用手势射出蛛丝。　<a href="https://xuanerxx777.github.io/webshift-ar/">Try&nbsp;it</a></p>
 
 ## Perspectives
 
-<p><a href="https://github.com/xuanerxx777/yunfan-agent-evaluation">Yunfan Agent Evaluation</a>　48 tasks, 144 runs. 27 tasks passed all three rounds.　<a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Read&nbsp;report</a></p>
+<p><a href="https://github.com/xuanerxx777/yunfan-agent-evaluation">Yunfan Agent Evaluation</a>　48 项任务共测试 144 次，其中 27 项连续三轮通过。　<a href="https://xuanerxx777.github.io/yunfan-agent-evaluation/">Read&nbsp;report</a></p>
